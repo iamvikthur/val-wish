@@ -5,6 +5,8 @@ html {
 body {
   margin: 0;
   font-family: "Work Sans", sans-serif;
+  color: #301020;
+  background: linear-gradient(135deg, #ffb3d9, #ffe3ed, #ffd6e6);
 }
 
 .container {
